@@ -1,0 +1,8 @@
+[Plymouth Theme]
+Name=Black Hole
+Description=A cinematic 3D black hole boot splash with accretion disk animations, cosmic glow effects, and fluid star field. Inspired by anime sci-fi aesthetics.
+ModuleName=script
+
+[script]
+ImageDir=/usr/share/plymouth/themes/blackhole
+ScriptFile=/usr/share/plymouth/themes/blackhole/blackhole.script
